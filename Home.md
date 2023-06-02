@@ -1,3 +1,3 @@
 Welcome to the SwiftLint wiki!
 
-Test
+Guys your wiki is editable by everyone!
